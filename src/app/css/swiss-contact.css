@@ -1,0 +1,276 @@
+/* ── Swiss contact page ── */
+.swiss-contact-page {
+  background: var(--swiss-white);
+  padding: 2.5rem 0 4rem;
+}
+
+@media (min-width: 1024px) {
+  .swiss-contact-page {
+    padding: 3rem 0 5rem;
+  }
+}
+
+.swiss-contact-page__intro {
+  margin-bottom: 1.75rem;
+}
+
+.swiss-contact-page__eyebrow {
+  margin-bottom: 0.375rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+}
+
+.swiss-contact-page__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--swiss-black);
+}
+
+.swiss-contact-page__text {
+  margin-top: 0.5rem;
+  max-width: 36rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+}
+
+.swiss-contact-page__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1280px) {
+  .swiss-contact-page__grid {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 1.75rem;
+  }
+}
+
+.swiss-contact-page__info {
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+}
+
+@media (min-width: 1280px) {
+  .swiss-contact-page__info {
+    width: 100%;
+    max-width: 22rem;
+    flex-shrink: 0;
+  }
+}
+
+.swiss-contact-page__info-head {
+  border-bottom: 1px solid var(--swiss-line);
+  padding: 0.875rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--swiss-black);
+}
+
+.swiss-contact-page__info-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.swiss-contact-page__detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.swiss-contact-page__detail-icon {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+.swiss-contact-page__detail-label {
+  margin-bottom: 0.125rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+}
+
+.swiss-contact-page__detail-value {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--swiss-gray);
+}
+
+.swiss-contact-page__detail-value a {
+  color: var(--swiss-black);
+  border-bottom: 1px solid var(--swiss-black);
+  padding-bottom: 1px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.swiss-contact-page__detail-value a:hover {
+  color: var(--swiss-red);
+  border-color: var(--swiss-red);
+}
+
+.swiss-contact-page__form-panel {
+  flex: 1;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+}
+
+.swiss-contact-page__form-inner {
+  padding: 1rem;
+}
+
+@media (min-width: 640px) {
+  .swiss-contact-page__form-inner {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiss-contact-page__form-inner {
+    padding: 1.75rem 2rem;
+  }
+}
+
+.swiss-contact-page__form-head {
+  margin-bottom: 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--swiss-black);
+}
+
+.swiss-contact-page__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.swiss-contact-page__row {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .swiss-contact-page__row {
+    flex-direction: row;
+  }
+}
+
+.swiss-contact-page__field {
+  flex: 1;
+  min-width: 0;
+}
+
+.swiss-contact-page__label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--swiss-black);
+}
+
+.swiss-contact-page__required {
+  color: var(--swiss-red);
+}
+
+.swiss-contact-page__input,
+.swiss-contact-page__textarea {
+  width: 100%;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+  padding: 0.6875rem 0.875rem;
+  font-size: 0.8125rem;
+  color: var(--swiss-black);
+  outline: none;
+}
+
+.swiss-contact-page__textarea {
+  min-height: 8rem;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.swiss-contact-page__input::placeholder,
+.swiss-contact-page__textarea::placeholder {
+  color: var(--swiss-gray);
+}
+
+.swiss-contact-page__input:focus,
+.swiss-contact-page__textarea:focus {
+  outline: 2px solid var(--swiss-red);
+  outline-offset: -2px;
+}
+
+.swiss-contact-page__input--error,
+.swiss-contact-page__textarea--error {
+  border-color: var(--swiss-red);
+}
+
+.swiss-contact-page__field-error {
+  margin-top: 0.375rem;
+  font-size: 0.6875rem;
+  color: var(--swiss-red);
+}
+
+.swiss-contact-page__message {
+  margin-top: 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.swiss-contact-page__message--error {
+  color: var(--swiss-red);
+}
+
+.swiss-contact-page__message--success {
+  color: var(--swiss-black);
+}
+
+.swiss-contact-page__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.375rem;
+  padding: 0 1.5rem;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.swiss-contact-page__submit:hover:not(:disabled) {
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+.swiss-contact-page__submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

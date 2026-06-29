@@ -1,0 +1,56 @@
+.minimal-categories {
+  --primary: #9ca3af;
+}
+
+.minimal-categories-carousel {
+  position: relative;
+  isolation: isolate;
+  border-radius: 1rem;
+  border: 1px solid rgb(229 231 235 / 0.85);
+  background: #fff;
+}
+
+.minimal-categories-carousel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      var(--primary) 0,
+      var(--primary) 1px,
+      transparent 0,
+      transparent 50%
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      var(--primary) 0,
+      var(--primary) 1px,
+      transparent 0,
+      transparent 50%
+    );
+  background-size: 5px 5px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 92%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 92%);
+}
+
+.minimal-categories-carousel__viewport,
+.minimal-categories-carousel__controls {
+  position: relative;
+  z-index: 1;
+}
+
+.minimal-categories-carousel__image {
+  object-fit: contain;
+  padding: 1.25rem;
+  background: #f9fafb;
+}
+
+@media (min-width: 640px) {
+  .minimal-categories-carousel__image {
+    padding: 1.5rem;
+  }
+}

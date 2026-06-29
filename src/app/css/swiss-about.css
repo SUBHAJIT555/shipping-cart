@@ -1,0 +1,481 @@
+/* ── Swiss about page ── */
+.swiss-about {
+  background: var(--swiss-white);
+}
+
+/* Hero */
+.swiss-about__hero {
+  border-bottom: 2px solid var(--swiss-line);
+}
+
+.swiss-about__hero-inner {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 2rem 1rem 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  .swiss-about__hero-inner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: stretch;
+    gap: 2rem;
+    padding: 2.75rem 1.5rem 3rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiss-about__hero-inner {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.swiss-about__eyebrow {
+  margin-bottom: 0.5rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+}
+
+.swiss-about__hero-title {
+  margin-bottom: 0.875rem;
+  font-size: clamp(1.5rem, 3.7vw, 2.375rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--swiss-black);
+}
+
+.swiss-about__hero-text {
+  max-width: 38rem;
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--swiss-gray);
+}
+
+.swiss-about__hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-top: 1.25rem;
+}
+
+.swiss-about__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.375rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.swiss-about__btn:hover {
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+.swiss-about__brand-card {
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+}
+
+.swiss-about__brand-card-inner {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .swiss-about__brand-card-inner {
+    padding: 2rem 1.5rem;
+  }
+}
+
+.swiss-about__brand-logo {
+  display: inline-flex;
+  margin-bottom: 0.875rem;
+  align-items: center;
+}
+
+.swiss-about__brand-tagline {
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+}
+
+.swiss-about__brand-quote {
+  margin-top: 1rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--swiss-black);
+}
+
+/* Stats */
+.swiss-about__stats {
+  border-bottom: 2px solid var(--swiss-line);
+}
+
+.swiss-about__stats-inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1170px;
+  margin: 0 auto;
+  border-left: 1px solid var(--swiss-line);
+  border-top: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 768px) {
+  .swiss-about__stats-inner {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.swiss-about__stat {
+  padding: 1.25rem 1rem;
+  text-align: left;
+  border-right: 1px solid var(--swiss-line);
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+.swiss-about__stat-value {
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--swiss-black);
+}
+
+.swiss-about__stat-label {
+  margin-top: 0.25rem;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--swiss-gray);
+}
+
+/* Sections */
+.swiss-about__section {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 2.75rem 1rem;
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 640px) {
+  .swiss-about__section {
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiss-about__section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.swiss-about__section--no-bottom {
+  border-bottom: none;
+}
+
+.swiss-about__section-head {
+  margin-bottom: 1.75rem;
+}
+
+.swiss-about__section-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--swiss-black);
+}
+
+.swiss-about__section-desc {
+  margin-top: 0.5rem;
+  max-width: 34rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+}
+
+/* Story */
+.swiss-about__story {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .swiss-about__story {
+    grid-template-columns: 18rem minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+  }
+}
+
+.swiss-about__timeline {
+  border: 1px solid var(--swiss-line);
+}
+
+.swiss-about__timeline-item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+.swiss-about__timeline-item:last-child {
+  border-bottom: none;
+}
+
+.swiss-about__timeline-marker {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: var(--swiss-black);
+}
+
+.swiss-about__timeline-year {
+  margin-bottom: 0.2rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+}
+
+.swiss-about__timeline-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--swiss-black);
+}
+
+.swiss-about__timeline-text {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--swiss-gray);
+}
+
+.swiss-about__prose {
+  border: 1px solid var(--swiss-line);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--swiss-gray);
+}
+
+@media (min-width: 768px) {
+  .swiss-about__prose {
+    padding: 1.5rem;
+  }
+}
+
+/* Mission / values */
+.swiss-about__bento {
+  display: grid;
+  gap: 0;
+  border: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 768px) {
+  .swiss-about__bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.swiss-about__bento-card {
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+.swiss-about__bento-card:last-child {
+  border-bottom: none;
+}
+
+@media (min-width: 768px) {
+  .swiss-about__bento-card {
+    border-bottom: none;
+  }
+
+  .swiss-about__bento-card + .swiss-about__bento-card {
+    border-left: 1px solid var(--swiss-line);
+  }
+}
+
+.swiss-about__bento-card-inner {
+  padding: 1.25rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .swiss-about__bento-card-inner {
+    padding: 1.5rem;
+  }
+}
+
+.swiss-about__bento-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.swiss-about__bento-icon {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: var(--swiss-black);
+}
+
+.swiss-about__bento-label {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--swiss-black);
+}
+
+.swiss-about__bento-text {
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--swiss-gray);
+}
+
+.swiss-about__values-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.swiss-about__value-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--swiss-gray);
+}
+
+.swiss-about__value-check {
+  display: inline-flex;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: #15803d;
+}
+
+/* Features */
+.swiss-about__features {
+  display: grid;
+  gap: 0;
+  border: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 640px) {
+  .swiss-about__features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .swiss-about__features {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.swiss-about__feature {
+  border-right: 1px solid var(--swiss-line);
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+.swiss-about__feature-inner {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  padding: 1.25rem 1rem;
+}
+
+.swiss-about__feature-icon {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  color: var(--swiss-black);
+  margin-bottom: 0.875rem;
+}
+
+.swiss-about__feature-title {
+  margin-bottom: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--swiss-black);
+}
+
+.swiss-about__feature-text {
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--swiss-gray);
+}
+
+/* CTA */
+.swiss-about__cta {
+  border-top: 2px solid var(--swiss-line);
+}
+
+.swiss-about__cta-inner {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 2.75rem 1rem 3rem;
+  text-align: center;
+}
+
+@media (min-width: 1280px) {
+  .swiss-about__cta-inner {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.swiss-about__cta-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--swiss-black);
+}
+
+.swiss-about__cta-text {
+  margin: 0.625rem auto 1.25rem;
+  max-width: 32rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+}
+
+.swiss-about__cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.625rem;
+}

@@ -1,0 +1,11 @@
+/* Shared Swiss design tokens */
+:root {
+  --swiss-primary: #1206b0;
+  --swiss-primary-dark: #0d0485;
+  --swiss-text: #1206b0;
+  --swiss-white: #ffffff;
+  --swiss-red: #ff0000;
+  --swiss-gray: #1a1a1a;
+  --swiss-line: #1206b0;
+  --swiss-black: #1206b0;
+}

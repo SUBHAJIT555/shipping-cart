@@ -1,0 +1,195 @@
+/* ── Swiss FAQ page ── */
+.swiss-faq-page {
+  background: var(--swiss-white);
+  padding: 2.5rem 0 4rem;
+}
+
+@media (min-width: 1024px) {
+  .swiss-faq-page {
+    padding: 3rem 0 5rem;
+  }
+}
+
+.swiss-faq-page__intro {
+  margin-bottom: 2rem;
+}
+
+.swiss-faq-page__eyebrow {
+  margin-bottom: 0.375rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+}
+
+.swiss-faq-page__title {
+  font-size: clamp(1.25rem, 2.8vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--swiss-black);
+}
+
+.swiss-faq-page__desc {
+  margin-top: 0.5rem;
+  max-width: 36rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+}
+
+.swiss-faq-page__accordion {
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+}
+
+.swiss-faq-page .faq-accordion__list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.swiss-faq-page .faq-accordion__item {
+  width: 100%;
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+.swiss-faq-page .faq-accordion__item:last-child {
+  border-bottom: none;
+}
+
+.swiss-faq-page .faq-accordion__trigger {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: 3.5rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: flex-start;
+  border: none;
+  border-left: 4px solid var(--swiss-line);
+  background: transparent;
+  padding: 0.9rem 2.75rem 0.9rem 2.9rem;
+  text-align: left;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--swiss-gray);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.swiss-faq-page .faq-accordion__trigger:hover {
+  background: #f6f6ff;
+  color: var(--swiss-black);
+}
+
+.swiss-faq-page .faq-accordion__trigger--active {
+  border-left-color: var(--swiss-red);
+  color: var(--swiss-black);
+  font-weight: 700;
+}
+
+.swiss-faq-page .faq-accordion__symbol {
+  position: absolute;
+  top: 50%;
+  left: 0.95rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--swiss-black);
+  transform: translateY(-50%);
+}
+
+.swiss-faq-page .faq-accordion__question {
+  padding-right: 1.75rem;
+}
+
+.swiss-faq-page .faq-accordion__chevron {
+  position: absolute;
+  right: 1.1rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-top: 2px solid var(--swiss-black);
+  border-right: 2px solid var(--swiss-black);
+  transform: rotate(135deg);
+  transition: transform 0.2s ease-in-out;
+}
+
+.swiss-faq-page .faq-accordion__chevron--active {
+  transform: rotate(-45deg);
+}
+
+.swiss-faq-page .faq-accordion__panel {
+  display: grid;
+  width: 100%;
+  border-left: 4px solid var(--swiss-line);
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease-in-out;
+}
+
+.swiss-faq-page .faq-accordion__panel--active {
+  border-left-color: var(--swiss-red);
+  grid-template-rows: 1fr;
+}
+
+.swiss-faq-page .faq-accordion__panel-inner {
+  overflow: hidden;
+}
+
+.swiss-faq-page .faq-accordion__answer {
+  padding: 0 2.75rem 1rem 2.9rem;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--swiss-gray);
+}
+
+.swiss-faq-page__cta {
+  margin-top: 2rem;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+  padding: 1.5rem 1.25rem;
+}
+
+.swiss-faq-page__cta-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--swiss-black);
+}
+
+.swiss-faq-page__cta-text {
+  margin-bottom: 1.25rem;
+  max-width: 32rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+}
+
+.swiss-faq-page__cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.swiss-faq-page__cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.375rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.swiss-faq-page__cta-btn:hover {
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}

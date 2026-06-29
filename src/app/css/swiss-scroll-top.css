@@ -1,0 +1,32 @@
+/* ── Swiss scroll-to-top button ── */
+.swiss-scroll-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.5rem;
+  z-index: 999;
+  display: inline-flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+  transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .swiss-scroll-top {
+    right: 1.75rem;
+    bottom: 1.75rem;
+  }
+}
+
+.swiss-scroll-top:hover {
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+.swiss-scroll-top:active {
+  transform: translateY(1px);
+}

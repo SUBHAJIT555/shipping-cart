@@ -1,0 +1,179 @@
+/* ── Minimal hero ── */
+.minimal-hero {
+  --background: #fafafa;
+  --primary: #9ca3af;
+  position: relative;
+  overflow: hidden;
+  background: var(--background);
+}
+
+.dark .minimal-hero {
+  --background: #111827;
+  --primary: #6b7280;
+}
+
+.minimal-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.minimal-hero__bg-gradient {
+  position: absolute;
+  inset: 0;
+  opacity: 0.7;
+  background:
+    linear-gradient(
+      to bottom,
+      var(--background) 0%,
+      var(--background) 20%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    radial-gradient(
+      ellipse at 50% -10%,
+      var(--primary) 0%,
+      var(--background) 100%
+    );
+}
+
+.minimal-hero__bg-rays {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 200%;
+  height: 100%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  background-image: repeating-conic-gradient(
+    from 0deg at 50% 0%,
+    var(--primary) 0deg,
+    var(--primary) 2deg,
+    transparent 2deg,
+    transparent 12deg
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    rgba(0, 0, 0, 0) 70%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    rgba(0, 0, 0, 0) 70%
+  );
+}
+
+.minimal-hero__bg-rays--light {
+  opacity: 0.2;
+}
+
+.minimal-hero__bg-rays--dark {
+  display: none;
+  opacity: 0.6;
+}
+
+.dark .minimal-hero__bg-rays--light {
+  display: none;
+}
+
+.dark .minimal-hero__bg-rays--dark {
+  display: block;
+}
+
+.minimal-hero__inner {
+  position: relative;
+  z-index: 1;
+}
+
+.minimal-hero__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+@media (min-width: 1280px) {
+  .minimal-hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 393px;
+    align-items: stretch;
+    gap: 1.25rem;
+  }
+}
+
+.minimal-hero__main-col,
+.minimal-hero__side-col {
+  min-width: 0;
+}
+
+.minimal-hero__side-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+@media (min-width: 1280px) {
+  .minimal-hero__main-col {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+  }
+
+  .minimal-hero__side-col {
+    min-height: 100%;
+  }
+
+  .minimal-hero__carousel-card {
+    flex: 1;
+    height: 100%;
+  }
+
+  .minimal-hero__promo-card {
+    flex: 1;
+    min-height: 0;
+  }
+}
+
+.minimal-hero__carousel-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  overflow: hidden;
+}
+
+.minimal-hero__promo-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.minimal-hero__promo-card:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.minimal-hero-carousel {
+  width: 100%;
+  padding-bottom: 2.25rem;
+}
+
+.minimal-hero-carousel .swiper-pagination {
+  bottom: 12px !important;
+  z-index: 5;
+  line-height: 0;
+}
+
+.minimal-hero-carousel .swiper-pagination-bullet {
+  width: 24px !important;
+  height: 3px !important;
+  border-radius: 2px !important;
+  background: #d1d5db !important;
+  opacity: 1 !important;
+  margin: 0 4px !important;
+}
+
+.minimal-hero-carousel .swiper-pagination-bullet-active {
+  background: #111827 !important;
+  width: 32px !important;
+}

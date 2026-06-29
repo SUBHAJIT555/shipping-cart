@@ -1,0 +1,420 @@
+/* ── Swiss promo banner ── */
+.swiss-promo {
+  background: var(--swiss-white);
+  padding: 2.5rem 0 0;
+  border-bottom: 2px solid var(--swiss-line);
+}
+
+@media (min-width: 1024px) {
+  .swiss-promo {
+    padding: 3.5rem 0 0;
+  }
+}
+
+.swiss-promo__inner {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem 2.5rem;
+}
+
+@media (min-width: 1280px) {
+  .swiss-promo__inner {
+    padding: 0 0 3rem;
+  }
+}
+
+.swiss-promo__head {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 640px) {
+  .swiss-promo__head {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+  }
+}
+
+.swiss-promo__label {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+  margin-bottom: 0.5rem;
+}
+
+.swiss-promo__title {
+  font-size: clamp(1.375rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--swiss-black);
+  margin-bottom: 0.625rem;
+}
+
+.swiss-promo__desc {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+  max-width: 28rem;
+}
+
+.swiss-promo__head-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-height: 2.375rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .swiss-promo__head-cta {
+    align-self: auto;
+    flex-shrink: 0;
+  }
+}
+
+.swiss-promo__head-cta:hover {
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+/* ── Panel ── */
+.swiss-promo__panel {
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+}
+
+/* ── Featured promo ── */
+.swiss-promo__featured {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 768px) {
+  .swiss-promo__featured {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    min-height: 300px;
+  }
+}
+
+.swiss-promo__featured-copy {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 1rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .swiss-promo__featured-copy {
+    padding: 2rem 2rem 2rem 1.75rem;
+    border-right: 1px solid var(--swiss-line);
+  }
+}
+
+@media (min-width: 1024px) {
+  .swiss-promo__featured-copy {
+    padding: 2.5rem 2.5rem 2.5rem 2rem;
+  }
+}
+
+.swiss-promo__index {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--swiss-red);
+  margin-bottom: 0.625rem;
+}
+
+.swiss-promo__eyebrow {
+  display: block;
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--swiss-gray);
+  margin-bottom: 0.5rem;
+}
+
+.swiss-promo__meta {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--swiss-black);
+  margin-bottom: 0.75rem;
+}
+
+.swiss-promo__card-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: var(--swiss-black);
+  margin-bottom: 0.75rem;
+  max-width: 16em;
+}
+
+.swiss-promo__text {
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--swiss-gray);
+  max-width: 36rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .swiss-promo__text {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.swiss-promo__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-height: 2.375rem;
+  padding: 0 1.25rem;
+  margin-top: auto;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.swiss-promo__cta:hover {
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+.swiss-promo__featured-media {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 12rem;
+  padding: 1rem 1rem 0;
+  background: #f0f0f0;
+  border-top: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 768px) {
+  .swiss-promo__featured-media {
+    border-top: none;
+    padding: 1.5rem 1.5rem 0;
+    min-height: auto;
+  }
+}
+
+.swiss-promo__featured-media img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .swiss-promo__featured-media img {
+    max-height: 280px;
+  }
+}
+
+/* ── Compact promos grid ── */
+.swiss-promo__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .swiss-promo__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.swiss-promo__card {
+  display: flex;
+  flex-direction: column;
+  background: var(--swiss-white);
+  transition: background 0.15s ease;
+}
+
+.swiss-promo__card + .swiss-promo__card {
+  border-top: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 1024px) {
+  .swiss-promo__card + .swiss-promo__card {
+    border-top: none;
+    border-left: 1px solid var(--swiss-line);
+  }
+}
+
+.swiss-promo__card:hover {
+  background: #fafafa;
+}
+
+.swiss-promo__card-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 1.75rem;
+  padding: 0 0.875rem;
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+}
+
+.swiss-promo__card-bar .swiss-promo__index {
+  margin-bottom: 0;
+  color: var(--swiss-red);
+}
+
+.swiss-promo__card-bar-label {
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--swiss-white);
+}
+
+.swiss-promo__card-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  flex: 1;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+@media (min-width: 480px) {
+  .swiss-promo__card-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    padding: 1.25rem;
+    min-height: 220px;
+  }
+}
+
+@media (min-width: 640px) {
+  .swiss-promo__card-inner {
+    padding: 1.5rem;
+    min-height: 240px;
+  }
+}
+
+.swiss-promo__card--image-left .swiss-promo__card-media {
+  order: 1;
+}
+
+.swiss-promo__card--image-left .swiss-promo__card-copy {
+  order: 2;
+  text-align: right;
+}
+
+.swiss-promo__card--image-left .swiss-promo__cta {
+  align-self: flex-end;
+}
+
+.swiss-promo__card--image-right .swiss-promo__card-media {
+  order: 2;
+}
+
+.swiss-promo__card--image-right .swiss-promo__card-copy {
+  order: 1;
+  text-align: left;
+}
+
+.swiss-promo__card-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 8.5rem;
+  padding: 0.75rem;
+  background: #f0f0f0;
+}
+
+.swiss-promo__card-media img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 150px;
+  object-fit: contain;
+}
+
+@media (min-width: 640px) {
+  .swiss-promo__card-media img {
+    max-height: 170px;
+  }
+}
+
+.swiss-promo__card-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.swiss-promo__card-copy .swiss-promo__card-title {
+  font-size: 1.0625rem;
+  margin-bottom: 0.5rem;
+  max-width: none;
+}
+
+@media (min-width: 640px) {
+  .swiss-promo__card-copy .swiss-promo__card-title {
+    font-size: 1.125rem;
+  }
+}
+
+.swiss-promo__badge {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-bottom: 0.5rem;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--swiss-line);
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--swiss-black);
+  background: var(--swiss-white);
+}
+
+.swiss-promo__card--image-left .swiss-promo__badge {
+  align-self: flex-end;
+}
+
+.swiss-promo__card-copy .swiss-promo__text {
+  font-size: 0.75rem;
+  line-height: 1.55;
+  margin-bottom: 1rem;
+  max-width: none;
+}
+
+.swiss-promo__card-copy .swiss-promo__cta {
+  margin-top: auto;
+}

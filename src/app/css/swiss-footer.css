@@ -1,0 +1,236 @@
+/* ── Swiss footer ── */
+.swiss-footer {
+  background: var(--swiss-white);
+  border-top: 2px solid var(--swiss-line);
+}
+
+.swiss-footer__accent {
+  height: 2px;
+  background: var(--swiss-red);
+}
+
+.swiss-footer__inner {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 1rem 0;
+}
+
+@media (min-width: 1024px) {
+  .swiss-footer__inner {
+    padding-top: 2.75rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiss-footer__inner {
+    padding: 2.75rem 0 0;
+  }
+}
+
+.swiss-footer__main {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--swiss-line);
+  border-left: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 640px) {
+  .swiss-footer__main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .swiss-footer__main {
+    grid-template-columns: minmax(0, 1.35fr) repeat(3, minmax(0, 1fr));
+  }
+}
+
+.swiss-footer__col {
+  padding: 1.75rem 1rem 1.5rem;
+  border-right: 1px solid var(--swiss-line);
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 640px) {
+  .swiss-footer__col {
+    padding: 2rem 1.25rem 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .swiss-footer__col {
+    padding: 2.25rem 1.5rem 2rem;
+  }
+}
+
+.swiss-footer__brand-desc {
+  margin-top: 1rem;
+  max-width: 22rem;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--swiss-gray);
+}
+
+.swiss-footer__heading {
+  margin-bottom: 1rem;
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+}
+
+.swiss-footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.swiss-footer__link {
+  display: inline-flex;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--swiss-black);
+  border-bottom: 1px solid transparent;
+  padding-bottom: 1px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.swiss-footer__link:hover {
+  color: var(--swiss-red);
+  border-color: var(--swiss-red);
+}
+
+.swiss-footer__contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+@media (min-width: 1024px) {
+  .swiss-footer__contact-col {
+    text-align: right;
+  }
+
+  .swiss-footer__contact {
+    align-items: flex-end;
+  }
+
+  .swiss-footer__contact-row {
+    justify-content: flex-end;
+  }
+}
+
+.swiss-footer__contact-text {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+}
+
+.swiss-footer__contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+}
+
+.swiss-footer__icon-wrap {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+.swiss-footer__contact-value {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--swiss-black);
+}
+
+.swiss-footer__contact-value a {
+  color: inherit;
+  border-bottom: 1px solid var(--swiss-black);
+  padding-bottom: 1px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.swiss-footer__contact-value a:hover {
+  color: var(--swiss-red);
+  border-color: var(--swiss-red);
+}
+
+.swiss-footer__contact-meta {
+  margin-top: 0.25rem;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--swiss-gray);
+}
+
+.swiss-footer__bottom {
+  border-top: 1px solid var(--swiss-line);
+  margin-top: 1.5rem;
+  padding: 1.25rem 0 1.5rem;
+}
+
+.swiss-footer__bottom-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .swiss-footer__bottom-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.swiss-footer__copyright {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--swiss-gray);
+}
+
+.swiss-footer__payments {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.swiss-footer__payments-label {
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--swiss-black);
+}
+
+.swiss-footer__payment-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.375rem 0.625rem;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-white);
+}
+
+.swiss-footer__payment-icons img {
+  display: block;
+  height: auto;
+}

@@ -1,0 +1,362 @@
+/* ── Swiss new arrivals ── */
+.swiss-new-arrivals {
+  background: var(--swiss-white);
+  padding: 2.5rem 0 0;
+  border-bottom: 2px solid var(--swiss-line);
+}
+
+@media (min-width: 1024px) {
+  .swiss-new-arrivals {
+    padding: 3.5rem 0 0;
+  }
+}
+
+.swiss-new-arrivals__inner {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem 2.5rem;
+}
+
+@media (min-width: 1280px) {
+  .swiss-new-arrivals__inner {
+    padding: 0 0 3rem;
+  }
+}
+
+.swiss-new-arrivals__head {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 640px) {
+  .swiss-new-arrivals__head {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+  }
+}
+
+.swiss-new-arrivals__label {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--swiss-red);
+  margin-bottom: 0.5rem;
+}
+
+.swiss-new-arrivals__title {
+  font-size: clamp(1.375rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--swiss-black);
+  margin-bottom: 0.625rem;
+}
+
+.swiss-new-arrivals__desc {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--swiss-gray);
+  max-width: 28rem;
+}
+
+.swiss-new-arrivals__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-height: 2.375rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--swiss-line);
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .swiss-new-arrivals__cta {
+    align-self: auto;
+    flex-shrink: 0;
+  }
+}
+
+.swiss-new-arrivals__cta:hover {
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+}
+
+.swiss-new-arrivals__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid var(--swiss-line);
+  border-left: 1px solid var(--swiss-line);
+}
+
+@media (min-width: 640px) {
+  .swiss-new-arrivals__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .swiss-new-arrivals__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiss-new-arrivals__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.swiss-new-arrivals__grid .swiss-product-card {
+  border-right: 1px solid var(--swiss-line);
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+/* ── Swiss product card — editorial catalog layout ── */
+.swiss-product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100%;
+  cursor: pointer;
+  background: var(--swiss-white);
+  text-align: left;
+  transition: background 0.15s ease;
+}
+
+.swiss-product-card:hover {
+  background: #fafafa;
+}
+
+.swiss-product-card:focus-visible {
+  outline: 2px solid var(--swiss-red);
+  outline-offset: 3px;
+}
+
+.swiss-product-card__figure {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #f0f0f0;
+  border-bottom: 1px solid var(--swiss-line);
+}
+
+.swiss-product-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 1.25rem;
+  transition: transform 0.35s ease;
+}
+
+.swiss-product-card:hover .swiss-product-card__image {
+  transform: scale(1.04);
+}
+
+.swiss-product-card__figure-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 1.75rem;
+  padding: 0 0.75rem;
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+}
+
+.swiss-product-card__index {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--swiss-red);
+}
+
+.swiss-product-card__badge {
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--swiss-white);
+  opacity: 1;
+}
+
+.swiss-product-card__body {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem 1rem;
+  align-items: end;
+  padding: 0.875rem 0.875rem 0.75rem;
+  border-bottom: 3px solid var(--swiss-red);
+}
+
+@media (min-width: 640px) {
+  .swiss-product-card__body {
+    padding: 1rem 1rem 0.875rem;
+  }
+}
+
+.swiss-product-card__copy {
+  min-width: 0;
+}
+
+.swiss-product-card__title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--swiss-black);
+  margin-bottom: 0.375rem;
+}
+
+.swiss-product-card__reviews {
+  font-size: 0.5625rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--swiss-gray);
+}
+
+.swiss-product-card__price-block {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.swiss-product-card__price {
+  display: block;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--swiss-black);
+}
+
+.swiss-product-card__price-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.125rem;
+  margin-top: 0.25rem;
+}
+
+.swiss-product-card__price-old {
+  font-size: 0.625rem;
+  font-weight: 500;
+  color: var(--swiss-gray);
+  text-decoration: line-through;
+}
+
+.swiss-product-card__discount {
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--swiss-red);
+}
+
+.swiss-product-card__foot {
+  display: flex;
+  align-items: stretch;
+  margin-top: auto;
+  border-top: 1px solid var(--swiss-line);
+}
+
+.swiss-product-card__view-btn,
+.swiss-product-card__cart-btn,
+.swiss-product-card__wish-btn {
+  border: none;
+  background: var(--swiss-white);
+  color: var(--swiss-black);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.swiss-product-card__view-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 2.375rem;
+  padding: 0 0.625rem;
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.swiss-product-card__view-btn:hover {
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+}
+
+.swiss-product-card__cart-btn {
+  display: inline-flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 2.375rem;
+  padding: 0 0.5rem;
+  border-left: 1px solid var(--swiss-line);
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.swiss-product-card__cart-btn:hover {
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+}
+
+.swiss-product-card__cart-btn.is-in-cart {
+  background: #f5f5f5;
+  color: var(--swiss-gray);
+}
+
+.swiss-product-card__cart-btn.is-in-cart:hover {
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+}
+
+.swiss-product-card__wish-btn {
+  display: inline-flex;
+  width: 2.375rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid var(--swiss-line);
+}
+
+.swiss-product-card__wish-btn:hover,
+.swiss-product-card__wish-btn.is-active {
+  background: var(--swiss-black);
+  color: var(--swiss-white);
+}

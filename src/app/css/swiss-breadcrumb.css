@@ -1,0 +1,80 @@
+/* ── Swiss breadcrumb ── */
+.swiss-breadcrumb {
+  position: relative;
+  padding-top: 5.5rem;
+  background: var(--swiss-white);
+  border-bottom: 2px solid var(--swiss-line);
+}
+
+@media (min-width: 1280px) {
+  .swiss-breadcrumb {
+    padding-top: 5.75rem;
+  }
+}
+
+.swiss-breadcrumb__inner {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .swiss-breadcrumb__inner {
+    padding: 1.5rem 1.5rem 1.75rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiss-breadcrumb__inner {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.swiss-breadcrumb__trail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+  margin-bottom: 0.625rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--swiss-gray);
+}
+
+.swiss-breadcrumb__trail a {
+  color: var(--swiss-black);
+  transition: color 0.15s ease;
+}
+
+.swiss-breadcrumb__trail a:hover {
+  color: var(--swiss-red);
+}
+
+.swiss-breadcrumb__sep {
+  flex-shrink: 0;
+  color: var(--swiss-black);
+}
+
+.swiss-breadcrumb__current {
+  color: var(--swiss-red);
+}
+
+.swiss-breadcrumb__title {
+  font-size: clamp(1.25rem, 2.5vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--swiss-black);
+}
+
+.swiss-breadcrumb__desc {
+  margin-top: 0.375rem;
+  max-width: 38rem;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--swiss-gray);
+}
